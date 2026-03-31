@@ -1,0 +1,38 @@
+---
+description: Context for BlackRock Associate Data Engineer interview prep project
+alwaysApply: true
+---
+
+# BlackRock Interview Prep — Project Context
+
+## Situation
+
+Cristian Razo is preparing for a technical interview with a senior engineer at BlackRock SMA Solutions for an Associate Data Engineer position. The interview is scheduled for Tuesday. A talent acquisition recruiter hinted that questions will be based on resume experience, with a possible live coding session.
+
+## Cristian's Background
+
+- BS in Data Science & Statistics, UC Santa Barbara (2022)
+- Staff Data Engineer at Booz Allen Hamilton (July 2022 – present, ~4 years)
+- Works with DoD/USSF Space Systems Command — holds Secret clearance
+- Core skills: Python, SQL, PostgreSQL, Apache Airflow, Kafka, Neo4J, Docker, AWS, Azure
+- Certifications: Az-900, AWS Cloud Practitioner, CompTIA Security+
+- Key projects: DoD data catalog (1000+ sources), Space Weather ETL (bronze-silver-gold), Trav.AI (multi-agent LLM system), USSF IT Tools Catalog (2000 users, award-winning)
+
+## Job Posting Summary (BlackRock SMA Solutions)
+
+- Role: Associate Data Engineer on the data platform team
+- Must-have: 3+ years, Python, SQL, algorithms/data structures, troubleshooting live environments
+- Desirable: ETL, cloud (AWS/Azure/GCP), Snowflake, DAG scheduling, container orchestration, financial services
+- Team builds data-centric applications, data feeds, reporting at scale, data quality
+
+## Repo Structure
+
+- `prepare/Day1_Resume_Stories/` — STAR narratives for resume bullet points, mock questions
+- `prepare/Day2_SQL/` — SQL cheat sheet, 10 general practice problems, 5 finance-themed problems
+- `prepare/Day3_Python/` — Python cheat sheet, 10 practice problems with tests, mini ETL exercise
+- `prepare/Day4_System_Design/` — Data engineering concepts, Snowflake basics, Airflow deep dive, pipeline design exercise
+- `prepare/Day5_Game_Day/` — Final review cheat sheets, behavioral Q&A, interviewer questions
+
+## How to Help
+
+When Cristian asks for help in this project, assume the context is interview preparation. Help with mock questions, reviewing answers, explaining concepts deeper, generating additional practice problems, or running through the live coding exercises. Prioritize clarity and practical applicability over theoretical depth.
