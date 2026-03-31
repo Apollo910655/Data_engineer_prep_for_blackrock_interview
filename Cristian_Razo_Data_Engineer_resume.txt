@@ -1,0 +1,227 @@
+%-------------------------
+% Resume in Latex
+% Author : Cristian Razo
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.8in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-6pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-0pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-6pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Cristian Razo} \\ \vspace{1pt}
+    \small 951-407-8695 $|$ \href{mailto:x@x.com}{\underline{cristianrazo910@gmail.com}} $|$ 
+    \href{https://www.linkedin.com/in/cristian-razo-480733195}{\underline{linkedin.com/in/cristian-razo-480733195}} $|$
+    \small Government Clearance: Secret 
+    $|$
+     Santa Barbara , CA
+\end{center}
+{Data Engineer | Building scalable data pipelines and AI-driven solutions for enterprise systems}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University Of California Santa Barbara}{Santa Barbara, CA}
+      {Bachelor of Science in Data science and Statistics }{Sept. 2018 -- June 2022}
+
+      \vspace{3pt} {\scriptsize{} Relevant courses: Multivariable calculus , Advanced linear
+algebra , Theoretical math , Principles
+of data science ,CAPSTONE research course ,
+Principle of Machine Learning , Probability and Statistics
+Series, Linear Regression Principles ,Advance stats models ,
+Time series models , CS16(Python) and CS8(C++)
+      
+
+  \resumeSubHeadingListEnd
+    
+
+%-----------EXPERIENCE-----------
+     \section {Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Staff Data Engineer }{July 2022 -- Present}
+      {Booz Allen Hamilton}{Los Angeles, CA}
+      \resumeItemListStart
+        \resumeItem{Architected and developed a comprehensive data catalog application that is  integrated with three DoD Data platforms and has  processed over 1000 space related data sources for the USSF Space System Command. Increasing data discovery, sharing, and collaboration while ensuring data quality and integrity across multiple data sources}
+        \resumeItem{Consulted and engaged with clients on data architecture, data quality, and data ingestion strategies compliant with USSF policies, translating business requirements into technical solutions.}
+        \resumeItem{Designed, implemented services that aggregates data from various sources to support business decision-making, providing expert consultation on utilizing AI and machine learning to drive data-driven insights and strategic decisions}
+        \resumeItem{Deployed scalable ETL pipelines processing data via (airflow) batch, (kafka)streaming, and (Neo4J) Graph DB architectures, enabling efficient data transformation and relationship mapping}
+        \resumeItem{Containerized and deployed applications within the USSF network using Docker, ensuring consistent deployment and scalability across environment}
+        \resumeItemListEnd
+      
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+    \resumeSubheading
+      {Data Science Fellow and Learning Assistant}{Sep. 2020 -- June 2022}
+      {Central Coast Data Science Partnership | UCSB Department of Computer Science}{Santa Barbara, CA}
+      \resumeItemListStart
+        \resumeItem{Conducted collaborative data science research projects with external sponsors from academia and industry, delivering impactful solutions through rigorous training and mentorship}
+        \resumeItem{Mentored students in machine learning fundamentals, including supervised and unsupervised learning techniques, while engaging in outreach and education endeavors to provide data science expertise}
+    \resumeItemListEnd
+
+    
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+    \resumeProjectHeading 
+          {\textbf{Space Weather Data service project} $|$ \emph{Python, Postgres, Docker, Apache Airflow,NASA API}}{December 2025 -- January 2026}
+          \resumeItemListStart
+            \resumeItem{Designed and implemented an end-to-end ETL pipeline using Python and async/await patterns to collect space weather data from 10+ NASA API endpoints (DONKI, APOD, NEO), processing nested JSON structures and transforming raw data into structured formats for analysis}
+            \resumeItem{Built a bronze-silver-gold data architecture with PostgreSQL, implementing separate databases for raw and processed data layers, including upsert logic with conflict resolution to prevent duplicates and ensure data integrity across multiple data type. Gold table links solar flare  CME geomagnetic storm chain of events}
+            \resumeItem{Orchestrated a daily  batch ingestion workflow using Apache Airflow DAGs to schedule and manage ETL pipelines, implementing task dependencies for sequential data collection, transformation, and loading operations, with retry logic and failure notifications to ensure reliable daily batch processing of space weather data into PostgreSQL bronze silver and gold  layers}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Trav.AI} $|$ \emph{Python, FastAPI, Next.js, PostgreSQL, Docker, Groq, ollama, Langgraph/Langchain}}{January 2024 -- September 2024}
+          \resumeItemListStart
+            \resumeItem{Built a multi-agent system leveraging collaborative intelligence, conversation memory, and RAG operations to generate personalized landmark itinerary schedules with contextual suggestions. }
+            \resumeItem{Designed agentic workflow consisting of Senior DB Developer, Senior DB Analyst, and Travel Concierge agents, each assigned specialized tools based on their roles to achieve collaborative end goals}
+            \resumeItem{Implement a pipeline that processes and indexes famous city documents/landmarks and logs  into a vector database. Improves the agent's context occurrence combined with a web search tool.}            
+            \resumeItem{Containerized Trav.AI into three microservices (frontend, backend, PostgreSQL) enabling plug-and-play capability and horizontal scalability} 
+          \resumeItemListEnd
+      \resumeProjectHeading 
+          {\textbf{USSF S6 IT Tools Catalog} $|$ \emph{DAF365, Python, Powerplatform, Sharepoint ecosystem}}{June 2023 -- April 2024}
+          \resumeItemListStart
+            \resumeItem{Designed and developed a comprehensive IT catalog application leveraging document and web-scraped data, featuring 120 DoD-compliant tools for centralized discovery and management}
+            \resumeItem{Collected and centralized data from multiple sources via airflow batch process, creating a single repository of approved IT tools for USSF S6 in a DoD approved  postgresDB, improving tool accessibility and compliance tracking}
+            \resumeItem{Deployed the application within the DAF365 environment, resulting in an average of 2,000 active users and earning the "Most Innovative Application" award from USSF SSC S6}
+          \resumeItemListEnd   \resumeSubHeadingListEnd
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \scriptsize{\item{
+    \textbf{Data Engineer skills}{: Data modeling, Pipeline orchestration, Data Quality Assurance , AI Data transition layer ( vector db , Knowledge graph , MPC)} \\
+    \textbf{Programming Languages}{: Python, Rust, SQL, JavaScript} \\
+     \textbf{NonRelational DB}{:MongoDB  Amazon DynamoDB } \\
+     \textbf{Relational DB}{: PostgreSQL , mySQL , Amazon RDS } \\
+     \textbf{Graph DB}{: NEO4J , Amazon Neptune } \\
+     \textbf{Big Data tools}{: Hadoop , Spark  } \\
+     \textbf{Data Warehouse}{: Databricks  , Amazon Redshift } \\
+     \textbf{Frameworks}{: FastAPI, Pytorch, DBT, Sci-kit learn, Hugging face,  langgraph/langchain , llama index, Apache (spark,kafka,airflow)} \\
+     \textbf{Developer Tools}{: Git / Github, Docker, cursor, V0, vscode, Jira }  \\
+     \textbf{Orhcestration & streaming tools}{: Airflow, Kafka } }} \\
+     \textbf{Cloud Service}{: AWS, AZURE, Space Station } }} \\
+     \textbf{Certificate}{: Az-900, AWS cloud practioner, COMPTIA Security+ , BAH Python expert badge , BAH SQL expert badge} }}
+     \end{itemize}
+
+
+%-------------------------------------------
+\end{document}
